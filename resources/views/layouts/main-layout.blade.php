@@ -19,7 +19,7 @@
                     <a href="/" class="block text-teal-600 text-xl font-semibold" href="#">Galery App</a>
                 </div>
 
-                <div class="hidden md:block">
+                <div class="block">
                     <nav aria-label="Global">
                         <ul class="flex items-center gap-6 text-sm">
                             <li>
