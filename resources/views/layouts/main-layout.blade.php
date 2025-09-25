@@ -15,7 +15,7 @@
         <div class="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8">
             <div class="flex h-16 items-center justify-between">
                 <div class="md:flex md:items-center md:gap-12">
-                    <a href="/" class="block text-teal-600 text-xl font-semibold" href="#">Galery App</a>
+                    <a href="/" class="block text-teal-600 text-xl font-semibold">Galery App</a>
                 </div>
 
                 <div class="block">
@@ -31,13 +31,11 @@
 
                 <div class="flex items-center gap-4">
                     <div class="sm:flex sm:gap-4">
-                        <button
-                            class="inline-block rounded px-2 py-2 text-sm font-medium text-teal-600 transition hover:underline"
-                            href="#">Profile</button>
+                        <a class="inline-block rounded px-2 py-2 text-sm font-medium text-teal-600 transition hover:underline"
+                            href="/profile">Profile</a>
 
                         <button
-                            class="inline-block rounded bg-red-600 px-2 py-2 text-sm font-medium text-white transition hover:scale-110 hover:shadow-xl"
-                            href="#">Logout</button>
+                            class="inline-block rounded bg-red-600 px-2 py-2 text-sm font-medium text-white transition hover:scale-110 hover:shadow-xl">Logout</button>
                     </div>
                 </div>
             </div>
