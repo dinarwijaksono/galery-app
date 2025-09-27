@@ -15,6 +15,11 @@ class NavbarTest extends TestCase
 {
     public function test_renders_successfully()
     {
+        $this->seed(UserSeeder::class);
+        $user = User::first();
+
+        $this->actingAs($user);
+
         Livewire::test(Navbar::class)
             ->assertStatus(200);
     }
